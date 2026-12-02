@@ -1,6 +1,9 @@
 from sklearn.datasets import load_digits
 import numpy as np; import matplotlib.pyplot as plt; import pandas as pd
 from sklearn.decomposition import PCA
+from numpy.exceptions import ComplexWarning; import warnings
+
+warnings.filterwarnings("ignore", category=ComplexWarning) #Ignore ComplexWarnings for now
 
 def digits():
     #Load and standardize the data
